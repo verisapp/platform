@@ -1,0 +1,19 @@
+{
+  // Veris M2 app: Next.js on Cloudflare Workers through OpenNext.
+  // Worker "veris".
+  // Deploy: npm run deploy (builds with OpenNext first).
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "main": ".open-next/worker.js",
+  "name": "veris",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "services": [
+    // Self-reference, used by OpenNext for caching and revalidation; must match "name".
+    { "binding": "WORKER_SELF_REFERENCE", "service": "veris" }
+  ],
+  "observability": { "enabled": true }
+}

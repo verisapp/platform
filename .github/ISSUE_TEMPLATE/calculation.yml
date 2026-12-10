@@ -1,0 +1,20 @@
+name: Calculation question
+description: A number on a report looks wrong, or you want to know how it was reached
+labels: ["engine"]
+body:
+  - type: textarea
+    id: number
+    attributes:
+      label: Which number
+      description: The part of the report (breaches, performance, benchmark, data problems) and the value you saw.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected, and why
+  - type: input
+    id: engine
+    attributes:
+      label: Engine version
+      description: If you know it (the footer of an engine HTML report shows it).

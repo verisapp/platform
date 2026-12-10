@@ -1,0 +1,3 @@
+trade_id,time,asset,side,quantity,price,fee,fee_currency,reason
+A-0001,2026-11-20T14:05:00Z,NVDA,buy,1.25,182.40,0.68,USD,RSI below 30
+A-0002,2026-11-21T09:30:00Z,NVDA,sell,1.25,186.10,0.70,USD,Take profit at +2%

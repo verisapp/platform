@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Missing or wrong token or pool
+    url: https://github.com/verisapp/registry/issues
+    about: Token and pool changes go to the registry repo.

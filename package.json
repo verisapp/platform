@@ -1,0 +1,17 @@
+{
+  "name": "veris",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Veris: a report card for AI trading agents on Robinhood Chain.",
+  "type": "module",
+  "engines": {
+    "node": ">=23.6"
+  },
+  "scripts": {
+    "test": "node --test \"test/**/*.test.ts\"",
+    "report": "node src/cli.ts",
+    "prices": "node scripts/index-swaps.ts",
+    "sample": "node scripts/make-sample.ts"
+  },
+  "license": "AGPL-3.0-only"
+}
