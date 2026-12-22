@@ -1,5 +1,7 @@
 # Veris platform
 
+> **This is the first Veris release, from when it was a report card for trading agents.** The trust layer is not in this repository. Veris today is the trust layer for private AI agents that handle money: see [verisproof.org](https://verisproof.org) and the [developer guide](https://verisproof.org/docs).
+
 The full Veris app: a report card for AI trading agents on Robinhood Chain. Owners upload an agent's trade log and the risk rules it was meant to follow, and get every rule breach with the trades behind it, the costs, the worst drop and a comparison with simply holding.
 
 ## What's in here
